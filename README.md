@@ -42,6 +42,14 @@ Model-based controller recovering from pushes on hardware (3x speed) with estima
 Simulation only: hexapod walking over random step heights (0.02-0.2 m) and single-leg stance on a 0.2 m step, with tip-position and joint-torque plots.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://youtu.be/NfxzAixp-Jw"><img src="https://i.ytimg.com/vi/NfxzAixp-Jw/hqdefault.jpg" width="100%" alt="Journal manuscript video on YouTube: hexapod in simulation and Go1 Air on hardware"></a>
+<b>Contact-aware MPC-QP: hexapod and quadruped (journal manuscript)</b> · 1:29 · YouTube<br>
+Hexapod in simulation with a continuous contact confidence (4x and real time), and the same hierarchy on the Go1 Air hardware (6x, 3x). Results include the unfavorable one: more missed touchdowns, mostly short recontacts.
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 ## Go1 Air (M.S. thesis)
@@ -55,3 +63,5 @@ Unitree Go1 Air has no official low-level SDK and no foot force sensor output. I
 ## Hexapod (IFAC 2026)
 
 S. Ryu, S. Hur, W. Kong, and D. Choi, "Contact-Aware Hierarchical MPC-QP Framework for Hexapod Locomotion," 23rd IFAC World Congress, Busan, Republic of Korea, 2026.
+
+Journal manuscript in preparation (extends the IFAC paper): S. Ryu, J. Hur, W. Kong, and D. Choi, "Contact-Aware Hierarchical MPC-QP Control for Multi-Legged Robots: Hexapod Simulation Evaluation and Quadruped Hardware Implementation." Hexapod results are simulation-only; the quadruped shows hardware feasibility of the common hierarchy.

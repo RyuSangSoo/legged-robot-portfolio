@@ -22,6 +22,7 @@ h2 { font-size: 1.15rem; margin: 40px 0 12px; letter-spacing: 0.02em; }
 .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
 .card video { width: 100%; aspect-ratio: 16 / 9; background: #000; display: block; }
+.card iframe { width: 100%; aspect-ratio: 16 / 9; background: #000; display: block; border: 0; }
 .card .body { padding: 14px 16px 16px; display: grid; gap: 6px; }
 .card h3 { margin: 0; font-size: 1rem; }
 .meta { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -75,15 +76,21 @@ footer { color: var(--sub); font-size: 0.85rem; padding-top: 40px; padding-botto
     </article>
   </div>
 
-  <h2>Hexapod · IFAC World Congress 2026</h2>
+  <h2>Hexapod · IFAC World Congress 2026 and journal manuscript</h2>
   <div class="grid">
     <article class="card">
       <video controls preload="metadata" poster="posters/hexapod_ifac2026_simulation.jpg" src="videos/hexapod_ifac2026_simulation.mp4"></video>
       <div class="body"><h3>Contact-aware hierarchical MPC-QP</h3><div class="meta"><span class="tag">0:49</span><span class="tag">simulation</span></div>
       <p>Walking over random step heights (0.02–0.2 m) and single-leg stance on a 0.2 m step, with tip-position and joint-torque plots.</p></div>
     </article>
+    <article class="card">
+      <iframe src="https://www.youtube-nocookie.com/embed/NfxzAixp-Jw" title="Hexapod and quadruped (journal manuscript) video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+      <div class="body"><h3>Hexapod and quadruped (journal manuscript)</h3><div class="meta"><span class="tag">1:29</span><span class="tag">simulation + hardware</span><span class="tag">YouTube</span></div>
+      <p>Continuous contact confidence on the hexapod in simulation, and the same hierarchy on the Go1 Air hardware. Unfavorable results are shown too.</p></div>
+    </article>
   </div>
   <p class="lede" style="margin-top:12px">S. Ryu, S. Hur, W. Kong, and D. Choi, “Contact-Aware Hierarchical MPC-QP Framework for Hexapod Locomotion,” 23rd IFAC World Congress, Busan, 2026.</p>
+  <p class="lede" style="margin-top:8px">Journal manuscript in preparation: S. Ryu, J. Hur, W. Kong, and D. Choi, “Contact-Aware Hierarchical MPC-QP Control for Multi-Legged Robots: Hexapod Simulation Evaluation and Quadruped Hardware Implementation.” Hexapod results are simulation-only; the quadruped shows hardware feasibility of the common hierarchy.</p>
 </main>
 <footer>Source repository: <a href="https://github.com/RyuSangSoo/legged-robot-portfolio">github.com/RyuSangSoo/legged-robot-portfolio</a></footer>
 </body>
