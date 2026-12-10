@@ -42,14 +42,6 @@ Model-based controller recovering from pushes on hardware (3x speed) with estima
 Simulation only: hexapod walking over random step heights (0.02-0.2 m) and single-leg stance on a 0.2 m step, with tip-position and joint-torque plots.
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://youtu.be/NfxzAixp-Jw"><img src="https://i.ytimg.com/vi/NfxzAixp-Jw/hqdefault.jpg" width="100%" alt="Journal manuscript video on YouTube: hexapod in simulation and Go1 Air on hardware"></a>
-<b>Contact-aware MPC-QP: hexapod and quadruped (journal manuscript)</b> · 1:29 · YouTube<br>
-Hexapod in simulation with a continuous contact confidence (4x and real time), and the same hierarchy on the Go1 Air hardware (6x, 3x). Results include the unfavorable one: more missed touchdowns, mostly short recontacts.
-</td>
-<td width="50%" valign="top"></td>
-</tr>
 </table>
 
 ## Go1 Air (M.S. thesis)
