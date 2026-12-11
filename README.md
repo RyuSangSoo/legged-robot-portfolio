@@ -36,11 +36,7 @@ SRBD-MPC + Centroidal QP trot on hardware (6x speed) with the estimated top-down
 <b>Push recovery with reflex stepping</b> · 0:16<br>
 Model-based controller recovering from pushes on hardware (3x speed) with estimated foot placement and capture point. On-screen labels in Korean.
 </td>
-<td width="50%" valign="top">
-<a href="https://ryusangsoo.github.io/legged-robot-portfolio/videos/hexapod_ifac2026_simulation.mp4"><img src="previews/hexapod_ifac2026_simulation.gif" width="100%" alt="Hexapod simulation preview: walking over random step heights"></a>
-<b>Hexapod locomotion (IFAC 2026)</b> · 0:49<br>
-Simulation only: hexapod walking over random step heights (0.02-0.2 m) and single-leg stance on a 0.2 m step, with tip-position and joint-torque plots.
-</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
